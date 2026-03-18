@@ -1,0 +1,1 @@
+"""CareOps Platform application package."""

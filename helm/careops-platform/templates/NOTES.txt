@@ -1,0 +1,10 @@
+1. Confirm the release status:
+   helm status {{ .Release.Name }} -n {{ .Release.Namespace }}
+
+2. Validate application health:
+   kubectl get pods -n {{ .Release.Namespace }}
+   kubectl port-forward svc/{{ include "careops-platform.fullname" . }} 8000:{{ .Values.service.port }} -n {{ .Release.Namespace }}
+   curl http://127.0.0.1:8000/health/ready
+
+3. Check metrics:
+   curl http://127.0.0.1:8000/metrics

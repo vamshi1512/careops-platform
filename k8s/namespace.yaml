@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: careops
+  labels:
+    app.kubernetes.io/name: careops-platform
+    app.kubernetes.io/part-of: careops-platform

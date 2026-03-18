@@ -1,0 +1,15 @@
+black==24.10.0
+email-validator==2.2.0
+fakeredis==2.26.2
+fastapi==0.115.5
+httpx==0.27.2
+prometheus-client==0.21.0
+psycopg[binary]==3.2.3
+pydantic-settings==2.6.1
+pytest==8.3.3
+pytest-cov==6.0.0
+python-dotenv==1.0.1
+redis==5.2.0
+ruff==0.7.3
+SQLAlchemy==2.0.36
+uvicorn[standard]==0.32.0
